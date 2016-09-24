@@ -24,8 +24,8 @@ Here's some screen shots:
 ![](https://github.com/kx499/ostip/blob/master/doc/ostip_addevent.png)
 
 **View Event**
-![](https://github.com/kx499/ostip/blob/master/doc/ostip_viewevent.png)
-![](https://github.com/kx499/ostip/blob/master/doc/ostip_viewevent2.png)
+![](https://github.com/kx499/ostip/blob/master/doc/ostip_eventview.png)
+![](https://github.com/kx499/ostip/blob/master/doc/ostip_eventview2.png)
 
 **Add Indicator**
 ![](https://github.com/kx499/ostip/blob/master/doc/ostip_addindicator.png)
