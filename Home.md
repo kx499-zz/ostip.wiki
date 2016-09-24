@@ -10,8 +10,8 @@ Main Features/Functionality
 * API to bulk upload/download indicators and add/delete events
 * Ability to Add indicators by email
 * Functionality to add events in pending state and approve later
-* Feed/OSINT scheduled pull/parsing (Similar to how MineMeld functions)
-* Expiration 
+* Customizable and modular Feed/OSINT scheduled pull/parsing (Similar to how MineMeld functions)
+* Indicator Expiration 
 
 Here's some screen shots:
 
