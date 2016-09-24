@@ -15,7 +15,6 @@ Main Features/Functionality
 * Indicator Expiration 
 
 Here's some screen shots:
-
 ![](https://github.com/kx499/ostip/blob/master/doc/ostip_addevent.png)
 
 
