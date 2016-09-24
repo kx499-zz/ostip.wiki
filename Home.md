@@ -5,6 +5,7 @@ OSTIP is a learning project that I have been using to learn Flask/SqlAlchemy/Cel
 Main Features/Functionality
 * Indicator storage database
 * Groups indicators by "Events" (similar to the MISP model)
+* Correlate indicators on indicator input (again similar to misp)
 * Data validation by indicator type 
 * Clean simple UI for entering/managing indicators and events
 * API to bulk upload/download indicators and add/delete events
@@ -14,6 +15,7 @@ Main Features/Functionality
 * Indicator Expiration 
 
 Here's some screen shots:
+
 
 
 
