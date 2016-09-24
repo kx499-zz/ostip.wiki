@@ -14,7 +14,26 @@ Main Features/Functionality
 * Customizable and modular Feed/OSINT scheduled pull/parsing (Similar to how MineMeld functions)
 * Indicator Expiration 
 
+Examples of API can be found in scripts folder, and examples of feed config can be found in feeder folder. 
+
 Here's some screen shots:
+**Home Page**
+![](https://github.com/kx499/ostip/blob/master/doc/ostip_home.png)
+
+**Add Event**
 ![](https://github.com/kx499/ostip/blob/master/doc/ostip_addevent.png)
+
+**View Event**
+![](https://github.com/kx499/ostip/blob/master/doc/ostip_viewevent.png)
+![](https://github.com/kx499/ostip/blob/master/doc/ostip_viewevent2.png)
+
+**Add Indicator**
+![](https://github.com/kx499/ostip/blob/master/doc/ostip_addindicator.png)
+
+**Data Type Config**
+![](https://github.com/kx499/ostip/blob/master/doc/ostip_datatype_config.png)
+
+
+
 
 
